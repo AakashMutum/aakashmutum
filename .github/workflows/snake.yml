@@ -1,8 +1,8 @@
-name: Generate snake animation
+name: Update profile pictures
 
 on:
-  schedule: # execute every 12 hours
-    - cron: "* */12 * * *"
+  schedule: # every 12 hours
+    - cron: "0 */12 * * *"
 
   workflow_dispatch:
 
@@ -18,14 +18,22 @@ jobs:
     timeout-minutes: 5
 
     steps:
-      - name: generate snake.svg
+      - uses: actions/checkout@v4
+
+      - name: draw the skyline
+        run: python3 skyline.py "$GITHUB_REPOSITORY_OWNER" dist/skyline.svg
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: draw the snake
         uses: Platane/snk/svg-only@v3
         with:
           github_user_name: ${{ github.repository_owner }}
-          outputs: dist/snake.svg?palette=github-dark
+          outputs: |
+            dist/snake.svg?color_snake=#f78c5c&color_dots=#211a30,#804840,#f78c5c,#fcc068,#fff4b4
+            dist/snake-light.svg?color_snake=#f78c5c&color_dots=#ebe6ee,#fcc068,#f78c5c,#804840,#211a30
 
-
-      - name: push snake.svg to the output branch
+      - name: push the pictures to the output branch
         uses: crazy-max/ghaction-github-pages@v3.1.0
         with:
           target_branch: output
