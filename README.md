@@ -1,132 +1,35 @@
-<br clear="both">
-
-<div>
-  <img style="100%" src="https://capsule-render.vercel.app/api?type=wave&height=100&section=header&reversal=false&fontSize=70&fontColor=FFFFFF&fontAlign=50&fontAlignY=50&stroke=-&animation=twinkling&descSize=20&descAlign=50&descAlignY=50&textBg=false&theme=tokyonight" />
-</div>
+<img src="https://raw.githubusercontent.com/AakashMutum/AakashMutum/output/skyline.svg" width="100%" alt="My last year on GitHub as a city at night, one building per week, with my streaks underneath" />
 
 ###
 
 <img align="right" height="260" src="./One_Summer_s_Day_GO_remix.gif" />
 
-###
-
 <h3 align="left">Wassup peeps, Aakash here!</h3>
-
-###
 
 <p align="left">idk what to keep here so just check out my projects ig? :)</p>
 
-###
+<p align="left"><sub>that city up there is my last year on github. every building is a week, every lit window is a day i got something done. lightning only hits my busiest weeks.</sub></p>
+
+<p align="left">
+  <a href="https://youtu.be/dQw4w9WgXcQ"><img src="./assets/youtube.svg" height="30" alt="YouTube" /></a>
+  <a href="https://www.instagram.com/aakashmutum/"><img src="./assets/instagram.svg" height="30" alt="Instagram" /></a>
+  <a href="mailto:aakash.mutum@gmail.com"><img src="./assets/gmail.svg" height="30" alt="Gmail" /></a>
+  <a href="https://www.linkedin.com/in/aakashsinghmutum/"><img src="./assets/linkedin.svg" height="30" alt="LinkedIn" /></a>
+</p>
 
 <br clear="both">
 
-<p align="left"></p>
+###
+
+<img src="./assets/shelf.svg" width="100%" alt="Python, C, R, MATLAB, NumPy, HTML, Git, GitHub, VS Code, MySQL, PostgreSQL, MongoDB, Supabase, Docker, Google Cloud, Chrome and Photoshop on two shelves" />
 
 ###
 
-<br clear="both">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AakashMutum/AakashMutum/output/snake.svg" />
+  <img src="https://raw.githubusercontent.com/AakashMutum/AakashMutum/output/snake-light.svg" width="100%" alt="Snake eating my contributions" />
+</picture>
 
 <div align="center">
-  <a href="https://www.python.org/" target="_blank">
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="33" alt="python logo" />
-  </a>
-  <img width="12" />
-
-  <a href="https://en.cppreference.com/w/c" target="_blank">
-    <img src="https://cdn.simpleicons.org/c/A8B9CC" height="33" alt="c logo" />
-  </a>
-  <img width="12" />
-
-  <a href="https://github.com/" target="_blank">
-    <img src="https://cdn.simpleicons.org/github/181717" height="33" alt="github logo" />
-  </a>
-  <img width="12" />
-
-  <a href="https://cloud.google.com/" target="_blank">
-    <img src="https://skillicons.dev/icons?i=gcp" height="33" alt="google cloud logo" />
-  </a>
-  <img width="12" />
-
-  <a href="https://developer.mozilla.org/en-US/docs/Web/HTML" target="_blank">
-    <img src="https://cdn.simpleicons.org/html5/E34F26" height="33" alt="html5 logo" />
-  </a>
-  <img width="12" />
-
-  <a href="https://www.mysql.com/" target="_blank">
-    <img src="https://cdn.simpleicons.org/mysql/4479A1" height="33" alt="mysql logo" />
-  </a>
-  <img width="12" />
-
-  <a href="https://www.mathworks.com/products/matlab.html" target="_blank">
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/matlab/matlab-original.svg" height="33" alt="matlab logo" />
-  </a>
-  <img width="12" />
-
-  <a href="https://www.google.com/chrome/" target="_blank">
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/chrome/chrome-original.svg" height="33" alt="chrome logo" />
-  </a>
-  <img width="12" />
-
-  <a href="https://git-scm.com/" target="_blank">
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="33" alt="git logo" />
-  </a>
-  <img width="12" />
-
-  <a href="https://www.mongodb.com/" target="_blank">
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" height="33" alt="mongodb logo" />
-  </a>
-  <img width="12" />
-
-  <a href="https://numpy.org/" target="_blank">
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/numpy/numpy-original.svg" height="33" alt="numpy logo" />
-  </a>
-  <img width="12" />
-
-  <a href="https://www.adobe.com/products/photoshop.html" target="_blank">
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/photoshop/photoshop-plain.svg" height="33" alt="photoshop logo" />
-  </a>
-  <img width="12" />
-
-  <a href="https://www.r-project.org/" target="_blank">
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/r/r-original.svg" height="33" alt="r logo" />
-  </a>
-  <img width="12" />
-
-  <a href="https://code.visualstudio.com/" target="_blank">
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" height="33" alt="vscode logo" />
-  </a>
+  <img src="https://visitor-badge.laobi.icu/badge?page_id=aakashmutum.aakashmutum&left_text=Humans(probably)&left_color=%23211a30&right_color=%23f78c5c" alt="Visitor count" />
 </div>
-
-###
-
-<br clear="both">
-
-<div align="center">
-  <a href="https://youtu.be/dQw4w9WgXcQ" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Youtube&logo=youtube&label=&color=FF0000&logoColor=white&style=for-the-badge" height="36" alt="youtube logo" />
-  </a>
-  <a href="https://www.instagram.com/aakashmutum/" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Instagram&logo=instagram&label=&color=E4405F&logoColor=white&style=for-the-badge" height="36" alt="instagram logo" />
-  </a>
-  <a href="mailto:aakash.mutum@gmail.com" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Gmail&logo=gmail&label=&color=D14836&logoColor=white&style=for-the-badge" height="36" alt="gmail logo" />
-  </a>
-  <a href="https://www.linkedin.com/in/aakashsinghmutum/" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&style=for-the-badge" height="36" alt="linkedin logo" />
-  </a>
-</div>
-
-###
-
-<br clear="both">
-
-<img src="https://raw.githubusercontent.com/aakashmutum/aakashmutum/output/snake.svg" alt="Snake animation" />
-
-###
-
-<div align="center">
-  <img src="https://visitor-badge.laobi.icu/badge?page_id=aakashmutum.aakashmutum&left_text=Humans(probably)" />
-</div>
-
-###
-
