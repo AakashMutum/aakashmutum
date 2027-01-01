@@ -6,7 +6,7 @@
 
 <h3 align="left">Wassup peeps, Aakash here!</h3>
 
-<p align="left">idk what to keep here so just check out my projects ig? :)</p>
+<p align="left">idk what to keep here so just check out my projects :)</p>
 
 <p align="left"><sub>that city up there is my last year on github. every building is a week, every lit window is a day i got something done. lightning only hits my busiest weeks.</sub></p>
 
